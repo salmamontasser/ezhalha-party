@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>إزهلها بارتي | كل تفاصيل مناسبتك في مكان واحد</title>
+  <meta name="description" content="إزهلها بارتي - المنصة السعودية لربط منظمي المناسبات بنخبة موردي خدمات الضيافة والاحتفالات." />
+  <link rel="icon" href="img/logo.webp" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Lalezar&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="img/hero-1.webp" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= الهيدر ================= -->
+  <header class="header" id="header">
+    <div class="header__bar">
+      <a href="#top" class="header__logo" aria-label="إزهلها بارتي - الرئيسية">
+        <img src="img/logo.webp" alt="إزهلها بارتي" width="66" height="66" />
+      </a>
+
+      <nav class="header__nav" aria-label="التنقل الرئيسي">
+        <a href="#services">استكشف الخدمات</a>
+        <a href="#occasions">المناسبات</a>
+        <a href="#suppliers">الموردون</a>
+        <a href="#how-it-works">كيف تعمل المنصة</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="icon-btn" aria-label="بحث">
+          <img src="img/icon-search-header.svg" alt="" width="20" height="20" />
+        </button>
+        <a href="#" class="header__login">تسجيل الدخول</a>
+        <a href="#" class="btn btn--brand header__cta">انضم كمورد</a>
+        <button type="button" class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="قائمة الموبايل">
+      <div class="mobile-menu__inner">
+        <a href="#services">استكشف الخدمات</a>
+        <a href="#occasions">المناسبات</a>
+        <a href="#suppliers">الموردون</a>
+        <a href="#how-it-works">كيف تعمل المنصة</a>
+        <div class="mobile-menu__btns">
+          <a href="#" class="btn btn--brand">انضم كمورد</a>
+          <a href="#" class="btn btn--ghost-white">تسجيل الدخول</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= الـHero ================= -->
+    <section class="hero" id="top" aria-roledescription="carousel" aria-label="العروض الرئيسية">
+      <div class="hero__frame">
+
+        <div class="hero__slide is-active" data-slide="0">
+          <div class="hero__img"><img src="img/hero-1.webp" alt="طاولة ضيافة فاخرة مزينة بالزهور الوردية" /></div>
+          <div class="hero__shade hero__shade--light"></div>
+          <div class="hero__content hero__content--right">
+            <h1 class="hero__title anim-in">
+              <span class="glow-text">كل تفاصيل مناسبتك</span><br />
+              <span class="glow-text">في مكان </span><span class="text-brand">واحـد</span>
+            </h1>
+            <p class="hero__text anim-in">من الضيافة والبوفيهات إلى الديكور والزهور، اكتشف خدمات وموردين يناسبون مناسبتك بكل سهولة.</p>
+            <div class="hero__btns anim-in">
+              <a href="#services" class="btn btn--brand btn--lg btn--arrow">
+                استكشف الخدمات
+                <img src="img/icon-arrow-small.svg" alt="" width="9.469" height="3.75" class="arrow-small" />
+              </a>
+              <a href="#how-it-works" class="btn btn--outline btn--lg">كيف تعمل المنصة؟</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__slide" data-slide="1" aria-hidden="true">
+          <div class="hero__img"><img src="img/hero-2.webp" alt="يد تمسك جوال يعرض تطبيق إزهلها بارتي بجانب ضيافة المناسبات" loading="lazy" /></div>
+          <div class="hero__shade hero__shade--dark"></div>
+          <div class="hero__content hero__content--left">
+            <h2 class="hero__title hero__title--center anim-in">احتياجات ومأكولات منـــــاسبتــك بسهــولــة</h2>
+            <a href="#services" class="btn btn--brand btn--lg btn--arrow hero__order anim-in" tabindex="-1">
+              اطلب الان
+              <img src="img/icon-arrow-small.svg" alt="" width="9.469" height="3.75" class="arrow-small" />
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__dots" role="tablist">
+          <button type="button" class="hero__dot is-active" aria-label="الشريحة 1"><span></span></button>
+          <button type="button" class="hero__dot" aria-label="الشريحة 2"><span></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= شريط البحث ================= -->
+    <form class="search" role="search" id="search-form">
+      <label class="search__field search__field--grow">
+        <span class="search__icon"><img src="img/icon-grid.svg" alt="" width="20" height="20" /></span>
+        <span class="search__body">
+          <span class="search__label">الخدمة</span>
+          <input type="text" name="service" placeholder="وش الخدمة اللي تحتاجها؟ (كوشة، بوفيه، قهوة...)" />
+        </span>
+      </label>
+      <span class="search__divider" aria-hidden="true"></span>
+      <label class="search__field">
+        <span class="search__icon"><img src="img/icon-location.svg" alt="" width="20" height="20" /></span>
+        <span class="search__body">
+          <span class="search__label">المدينة</span>
+          <span class="search__select">
+            <select name="city">
+              <option>الرياض</option>
+              <option>جدة</option>
+              <option>مكة المكرمة</option>
+              <option>المدينة المنورة</option>
+              <option>الدمام</option>
+              <option>الخبر</option>
+            </select>
+            <img src="img/icon-chevron-down.svg" alt="" width="21" height="21" />
+          </span>
+        </span>
+      </label>
+      <span class="search__divider" aria-hidden="true"></span>
+      <label class="search__field">
+        <span class="search__icon"><img src="img/icon-calendar.svg" alt="" width="20" height="20" /></span>
+        <span class="search__body">
+          <span class="search__label">تاريخ المناسبة <small>(اختياري)</small></span>
+          <input type="text" name="date" id="date-input" placeholder="حدد التاريخ" aria-label="تاريخ المناسبة" />
+        </span>
+      </label>
+      <button type="submit" class="btn btn--brand search__btn">
+        <img src="img/icon-search-btn.svg" alt="" width="20" height="20" />
+        ابحث عن الخدمات
+      </button>
+    </form>
+
+    <!-- ================= الخدمات ================= -->
+    <section class="section container container--1158" id="services">
+      <h2 class="section-title reveal">اكتشـف خـــدمات منـــاسبتــــك</h2>
+      <div class="cats stagger">
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-hosts.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">مضيفين وقهوجية</span><span class="cat__desc">كوادر احترافية للضيافة وتقديم القهوة السعودية</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-catering.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">كيترينق وبوفيهات</span><span class="cat__desc">بوفيهات عشاء مفتوحة ومقبلات شرقية وغربية</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-decor.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">ديكورات احتفالات</span><span class="cat__desc">تصميم كوشات، مسارح، وإضاءات هندسية ملهمة</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-sweets.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">حلويات وشوكليت</span><span class="cat__desc">كيك مناسبات مخصص وشوكولاتة بلجيكية فاخرة</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-flowers.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">زهور وهدايا</span><span class="cat__desc">باقات زهور طبيعية وتوزيعات هدايا مبتكرة</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-dj.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">طرب وDJ</span><span class="cat__desc">فرق موسيقية، دي جي نسائي ورجالي احترافي</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-supplies.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">مستلزمات المناسبات</span><span class="cat__desc">تأجير طاولات، كراسي، ومستلزمات الحفلات الكبرى</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-kitchens.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">مطابخ وذبائح</span><span class="cat__desc">إعداد ولائم اللحم والمفاطيح بأعلى معايير الجودة</span></span>
+        </a>
+        <a href="#suppliers" class="cat">
+          <span class="cat__img"><span><img src="img/cat-cafes.webp" alt="" loading="lazy" /></span></span>
+          <span class="cat__text"><span class="cat__title">كافيهات ولاونجات</span><span class="cat__desc">بار قهوة مختصة ومشروبات باردة للمناسبات</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= المناسبات ================= -->
+    <section class="section section--120 container container--1184" id="occasions">
+      <div class="section-head">
+        <h2 class="section-title section-title--alt reveal">لكل مناسبة، تفاصيل تليق فيها</h2>
+        <p class="section-sub reveal" style="--d:.1s">سواء كانت مناسبة شخصية أو فعالية رسمية، جمعنا لك أفضل ما تحتاجه لتخليد اللحظة.</p>
+      </div>
+
+      <div class="occ stagger">
+        <div class="tile tile--wedding">
+          <img src="img/occ-wedding.webp" alt="عروسان في حفل زفاف بقاعة مزينة بالزهور" loading="lazy" />
+          <div class="tile__shade" style="--from:64.6%"></div>
+          <div class="tile__body tile__body--stack">
+            <h3 class="tile__title tile__title--xl">حفلات الزواج والملكة</h3>
+            <a href="#" class="pill">اكتشف خدمات الاعراس والزفاف <img src="img/icon-arrow-line.svg" alt="" width="20.5" height="7.364" /></a>
+          </div>
+        </div>
+        <div class="tile tile--small">
+          <img src="img/occ-graduation.webp" alt="خريجة تحتفل بالتخرج أمام لافتة إنجاز مضيئة" loading="lazy" />
+          <div class="tile__shade"></div>
+          <div class="tile__body"><h3 class="tile__title">حفلات التخرج والنجاح</h3></div>
+        </div>
+        <div class="tile tile--small">
+          <img src="img/occ-reception.webp" alt="ركن استقبال مولود مزين بالبالونات" loading="lazy" />
+          <div class="tile__shade"></div>
+          <div class="tile__body"><h3 class="tile__title tile__title--md">حفل استقبال</h3></div>
+        </div>
+        <div class="tile tile--wide">
+          <img src="img/occ-corporate.webp" alt="منصة فعالية رسمية مع علم المملكة وشاشة عرض" loading="lazy" />
+          <div class="tile__shade" style="--from:58.8%"></div>
+          <div class="tile__body tile__body--row">
+            <h3 class="tile__title tile__title--xl">تنظيم الفعاليات والمناسبات باحترافية</h3>
+            <a href="#" class="pill">طلب عروض اسعار الشركات <img src="img/icon-arrow-line.svg" alt="" width="20.5" height="7.364" /></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= الخطوات ================= -->
+    <section class="section section--120 container container--1123" id="how-it-works">
+      <h2 class="section-title reveal">مناسبتك تبدأ بخطوات بسيطة</h2>
+      <div class="steps stagger">
+        <article class="step">
+          <span class="step__num">01</span>
+          <span class="step__label">الخطوة الأولى</span>
+          <h3 class="step__title">اكتشف الخدمات</h3>
+          <p class="step__desc">تصفح مئات الخدمات المنوعة في مدينتك، قارن الصور ونماذج الأعمال، واختر ما يلائم نمط مناسبتك وميزانيتك.</p>
+          <span class="step__line"></span>
+          <span class="step__note">✓ تصفح سلس وفلاتر ذكية</span>
+        </article>
+        <article class="step">
+          <span class="step__num step__num--featured">02</span>
+          <span class="step__label">الخطوة الثانية</span>
+          <h3 class="step__title">اختر المورد المناسب</h3>
+          <p class="step__desc">استعرض التقييمات الموثقة وسابقة أعمال الموردين المعتمدين وتواصل مباشرة لتنسيق تواريخ وتفاصيل الخدمة.</p>
+          <span class="step__line"></span>
+          <span class="step__note">✓ موردون موثوقون ومعتمدون</span>
+        </article>
+        <article class="step">
+          <span class="step__num">03</span>
+          <span class="step__label">الخطوة الثالثة</span>
+          <h3 class="step__title">أكمل طلبك وعش فرحتك</h3>
+          <p class="step__desc">اعتمد تفاصيل الحجز وتابع الخطوات حتى موعد مناسبتك بكل أمان وشفافية لتعيش لحظات لا تُنسى.</p>
+          <span class="step__line"></span>
+          <span class="step__note">✓ التزام وجودة تليق بضيوفك</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= الموردين ================= -->
+    <section class="section section--120 container container--1172" id="suppliers">
+      <h2 class="section-title reveal">اكتشف موردين مميزين</h2>
+      <div class="sups stagger">
+        <article class="sup">
+          <div class="sup__img">
+            <img src="img/sup-coffee.webp" alt="قصر الضيافة النجدية" loading="lazy" />
+            <span class="sup__rate"><b>★</b><span dir="ltr">4.9 (120+)</span></span>
+          </div>
+          <div class="sup__body">
+            <h3 class="sup__name">قصر الضيافة النجدية</h3>
+            <p class="sup__desc">متخصصون في تجهيز مجالس القهوة السعودية الفاخرة، ومباشرين بزي تراثي أنيق لجميع المناسبات.</p>
+            <a href="#" class="sup__btn">عرض التفاصيل <img src="img/icon-arrow-circle.svg" alt="" width="28" height="23.333" /></a>
+          </div>
+        </article>
+        <article class="sup">
+          <div class="sup__img">
+            <img src="img/sup-flowers.webp" alt="أوركيد ديزاين للزهور" loading="lazy" />
+            <span class="sup__rate"><b>★</b><span dir="ltr">4.8 (85+)</span></span>
+          </div>
+          <div class="sup__body">
+            <h3 class="sup__name">أوركيد ديزاين للزهور</h3>
+            <p class="sup__desc">تصميم مسكات العرائس ومداخل الحفلات وتنسيق الطاولات بزهور هولندية مستوردة فائقة الجودة.</p>
+            <a href="#" class="sup__btn">عرض التفاصيل <img src="img/icon-arrow-circle.svg" alt="" width="28" height="23.333" /></a>
+          </div>
+        </article>
+        <article class="sup">
+          <div class="sup__img">
+            <img src="img/sup-catering.webp" alt="لو رويال كيترينق" loading="lazy" />
+            <span class="sup__rate"><b>★</b><span dir="ltr">5.0 (210+)</span></span>
+          </div>
+          <div class="sup__body">
+            <h3 class="sup__name">لو رويال كيترينق</h3>
+            <p class="sup__desc">تجارب طهي استثنائية مع بوفيهات عشاء راقية ومحطات طبخ حية يقدمها أمهر الطهاة الدوليين.</p>
+            <a href="#" class="sup__btn">عرض التفاصيل <img src="img/icon-arrow-circle.svg" alt="" width="28" height="23.333" /></a>
+          </div>
+        </article>
+        <article class="sup">
+          <div class="sup__img">
+            <img src="img/sup-dj.webp" alt="نغم لايف للإنتاج والدي جي" loading="lazy" />
+            <span class="sup__rate"><b>★</b><span dir="ltr">4.9 (94)</span></span>
+          </div>
+          <div class="sup__body">
+            <h3 class="sup__name">نغم لايف للإنتاج والدي جي</h3>
+            <p class="sup__desc">أحدث أنظمة الإضاءة الليزرية، هندسة الصوت الاحترافية ودي جي متألق يواكب أحدث الشيلات والأغاني.</p>
+            <a href="#" class="sup__btn">عرض التفاصيل <img src="img/icon-arrow-circle.svg" alt="" width="28" height="23.333" /></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= ليش تختار إزهلها ================= -->
+    <section class="why">
+      <div class="why__glow why__glow--a" aria-hidden="true"></div>
+      <div class="why__glow why__glow--b" aria-hidden="true"></div>
+      <div class="container container--1180 why__inner">
+        <div class="section-head">
+          <h2 class="section-title section-title--light reveal">ليش تختار إزهلها؟</h2>
+          <p class="why__sub reveal" style="--d:.1s">القيمة التي نصنعها لأجلك</p>
+        </div>
+        <div class="why__grid stagger">
+          <article class="why-card why-card--white why-card--wide">
+            <span class="why-card__icon why-card__icon--soft" aria-hidden="true">🎯</span>
+            <h3 class="why-card__title why-card__title--lg">خدمات متنوعة في منصة واحدة</h3>
+            <p class="why-card__text why-card__text--lg">بدلاً من التشتت بين عشرات الحسابات وقنوات التواصل، جمعنا لك كل مستلزمات الحفل من كوشة وضيافة وبوفيه وعطورات في منصة واحدة موحدة، لتختار براحة تامة.</p>
+          </article>
+          <article class="why-card why-card--gradient">
+            <span class="why-card__icon why-card__icon--glass" aria-hidden="true">⭐</span>
+            <h3 class="why-card__title why-card__title--lg">موردون مستقلون ومحترفون</h3>
+            <p class="why-card__text">نختار شركاءنا بعناية لضمان التزامهم بالمواعيد وجودة المعروض، مع تمكين الكفاءات السعودية المبدعة.</p>
+          </article>
+          <article class="why-card why-card--outline">
+            <span class="why-card__icon" aria-hidden="true">🔍</span>
+            <h3 class="why-card__title">اكتشاف أسهل للخدمات والأسعار</h3>
+            <p class="why-card__text">فلاتر مخصصة حسب المدينة، الميزانية، وتصنيف الفعالية، تمنحك مقارنة واضحة بدون أسعار مخفية أو مفاجآت.</p>
+          </article>
+          <article class="why-card why-card--outline">
+            <span class="why-card__icon" aria-hidden="true">📋</span>
+            <h3 class="why-card__title">تنظيم احترافي لخطوات طلبك</h3>
+            <p class="why-card__text">مسار سلس من الاستفسار إلى الاتفاق النهائي، مع إمكانية متابعة تفاصيل الخدمات في كل مرحلة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= الأسئلة الشائعة ================= -->
+    <!-- الإجابات مش موجودة في التصميم، دي نصوص مقترحة تقدر تعدلها -->
+    <section class="faq" id="faq">
+      <div class="section-head section-head--tight">
+        <h2 class="section-title section-title--light reveal">عندك استفسار؟</h2>
+        <p class="faq__sub reveal" style="--d:.1s">إليك أكثر الأسئلة شيوعاً حول استخدام منصة إزهلها بارتي.</p>
+      </div>
+      <div class="faq__list stagger">
+        <div class="faq-item">
+          <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-1">
+            <span>كيف ألقى الخدمة المناسبة لمناسبتي؟</span>
+            <img src="img/icon-faq-chevron.svg" alt="" width="20" height="20" />
+          </button>
+          <div class="faq-item__a" id="faq-1" role="region"><div><p>استخدم شريط البحث في أعلى الصفحة: اختر نوع الخدمة والمدينة وتاريخ مناسبتك، وبنعرض لك الموردين المتاحين مع صور أعمالهم وتقييماتهم عشان تقارن وتختار بسهولة.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-2">
+            <span>كيف أستكشف الموردين وتفاصيل خدماتهم؟</span>
+            <img src="img/icon-faq-chevron.svg" alt="" width="20" height="20" />
+          </button>
+          <div class="faq-item__a" id="faq-2" role="region"><div><p>من قسم «اكتشف موردين مميزين» أو من تصنيفات الخدمات، اضغط «عرض التفاصيل» لأي مورد وبتشوف وصف الخدمة، نماذج الأعمال، التقييمات الموثقة وطريقة التواصل.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-3">
+            <span>كيف أنضم كشريك أو مورد خدمات في المنصة؟</span>
+            <img src="img/icon-faq-chevron.svg" alt="" width="20" height="20" />
+          </button>
+          <div class="faq-item__a" id="faq-3" role="region"><div><p>اضغط على «انضم كمورد» في أعلى الصفحة، عبّي بيانات نشاطك وأرفق نماذج من أعمالك، وبيتواصل معك فريقنا لمراجعة الطلب وتفعيل حسابك.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-item__q" aria-expanded="false" aria-controls="faq-4">
+            <span>وين ألقى تفاصيل الخدمة وأسعارها؟</span>
+            <img src="img/icon-faq-chevron.svg" alt="" width="20" height="20" />
+          </button>
+          <div class="faq-item__a" id="faq-4" role="region"><div><p>كل مورد له صفحة خاصة فيها تفاصيل الباقات والأسعار بشكل واضح بدون رسوم مخفية، وتقدر تفلتر النتائج حسب ميزانيتك.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= الفوتر ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid reveal">
+        <div class="footer__brand">
+          <img src="img/logo.webp" alt="إزهلها بارتي" width="82" height="82" class="footer__logo" loading="lazy" />
+          <p>إزهلها بارتي - المنصة السعودية الرائدة لربط منظمي المناسبات بنخبة موردي خدمات الضيافة والاحتفالات، لنجعل من مناسبتك ذكرى لا تُنسى.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="X (تويتر)">𝕏</a>
+            <a href="#" aria-label="إنستقرام">📷</a>
+            <a href="#" aria-label="تيك توك">🎵</a>
+          </div>
+        </div>
+        <div class="footer__col footer__col--3">
+          <h4>استكشف</h4>
+          <ul>
+            <li><a href="#">مضيفين وقهوجية</a></li>
+            <li><a href="#">كيترينق وبوفيهات مفتوحة</a></li>
+            <li><a href="#">ديكورات وتنسيق قاعات</a></li>
+            <li><a href="#">حلويات وشوكولاتة ضيافة</a></li>
+            <li><a href="#">تجهيز حفلات الأعراس</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>للموردين</h4>
+          <ul>
+            <li><a href="#">انضم كمورد شريك</a></li>
+            <li><a href="#">لوحة تحكم المورد</a></li>
+            <li><a href="#">شروط ومعايير الانضمام</a></li>
+            <li><a href="#">قصص نجاح الشركاء</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>مساعدة وقوانين</h4>
+          <ul>
+            <li><a href="#faq">الأسئلة الشائعة</a></li>
+            <li><a href="#">سياسة الخصوصية</a></li>
+            <li><a href="#">الشروط والأحكام</a></li>
+            <li><a href="#">مركز المساعدة وتواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>جميع الحقوق محفوظة لمنصة إزهلها بارتي © 2025</p>
+        <p>صُنِع بحب في المملكة العربية السعودية 🇸🇦</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
