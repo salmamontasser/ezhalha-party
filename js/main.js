@@ -32,6 +32,8 @@
   /* ---------- الـHero: سلايدر تلقائي ---------- */
   var SLIDE_MS = 6000;
   var hero = document.querySelector(".hero");
+  if (hero) initHero();
+  function initHero() {
   var slides = hero.querySelectorAll(".hero__slide");
   var dots = hero.querySelectorAll(".hero__dot");
   var current = 0;
@@ -95,9 +97,11 @@
     document.hidden ? pause() : resume();
   });
   show(0);
+  }
 
   /* ---------- حقل التاريخ ---------- */
   var dateInput = document.getElementById("date-input");
+  if (dateInput) {
   dateInput.addEventListener("focus", function () {
     dateInput.type = "date";
     try { dateInput.showPicker && dateInput.showPicker(); } catch (e) { /* بعض المتصفحات بترفض */ }
@@ -105,9 +109,17 @@
   dateInput.addEventListener("blur", function () {
     if (!dateInput.value) dateInput.type = "text";
   });
-  document.getElementById("search-form").addEventListener("submit", function (e) {
-    e.preventDefault();
-  });
+  }
+  // في الصفحة الرئيسية: البحث يودّي لصفحة استكشف الخدمات
+  var homeForm = document.getElementById("search-form");
+  if (homeForm && !document.getElementById("listing")) {
+    homeForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var data = { q: homeForm.elements.service.value.trim(), city: homeForm.elements.city.value };
+      try { sessionStorage.setItem("ezhalha-search", JSON.stringify(data)); } catch (err) { /* مش مهم */ }
+      location.href = "services.html";
+    });
+  }
 
   /* ---------- ظهور العناصر مع السكرول ---------- */
   var STAGGER_MS = 80;

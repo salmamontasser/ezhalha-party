@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>استكشف الخدمات | إزهلها بارتي</title>
+  <meta name="description" content="تصفح خدمات المناسبات في إزهلها بارتي: ضيافة، بوفيهات، ديكور، زهور، حلويات ودي جي، وفلترها حسب التصنيف والمدينة." />
+  <link rel="icon" href="img/logo.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Lalezar&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= الهيدر ================= -->
+  <header class="header" id="header">
+    <div class="header__bar">
+      <a href="index.html" class="header__logo" aria-label="إزهلها بارتي - الرئيسية">
+        <img src="img/logo.webp" alt="إزهلها بارتي" width="66" height="66" />
+      </a>
+
+      <nav class="header__nav" aria-label="التنقل الرئيسي">
+        <a href="services.html" class="is-current" aria-current="page">استكشف الخدمات</a>
+        <a href="index.html#occasions">المناسبات</a>
+        <a href="index.html#suppliers">الموردون</a>
+        <a href="index.html#how-it-works">كيف تعمل المنصة</a>
+      </nav>
+
+      <div class="header__actions">
+        <button type="button" class="icon-btn" aria-label="بحث">
+          <img src="img/icon-search-header.svg" alt="" width="20" height="20" />
+        </button>
+        <a href="#" class="header__login">تسجيل الدخول</a>
+        <a href="#" class="btn btn--brand header__cta">انضم كمورد</a>
+        <button type="button" class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="قائمة الموبايل">
+      <div class="mobile-menu__inner">
+        <a href="services.html" class="is-current" aria-current="page">استكشف الخدمات</a>
+        <a href="index.html#occasions">المناسبات</a>
+        <a href="index.html#suppliers">الموردون</a>
+        <a href="index.html#how-it-works">كيف تعمل المنصة</a>
+        <div class="mobile-menu__btns">
+          <a href="#" class="btn btn--brand">انضم كمورد</a>
+          <a href="#" class="btn btn--ghost-white">تسجيل الدخول</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= عنوان الصفحة ================= -->
+    <section class="page-hero" id="top">
+      <div class="page-hero__frame">
+        <img src="img/hero-1.webp" alt="" />
+        <div class="page-hero__shade"></div>
+        <div class="page-hero__content">
+          <nav class="crumbs" aria-label="مسار الصفحة"><a href="index.html">الرئيسية</a><span aria-hidden="true">‹</span><span>استكشف الخدمات</span></nav>
+          <h1 class="page-hero__title">استكشف خدمات مناسبتك</h1>
+          <p class="page-hero__text">كل اللي تحتاجه لحفلتك في مكان واحد. اختر التصنيف والمدينة، قارن بين الموردين واطلب الخدمة اللي تناسبك.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= شريط البحث ================= -->
+    <form class="search" role="search" id="search-form">
+      <label class="search__field search__field--grow">
+        <span class="search__icon"><img src="img/icon-grid.svg" alt="" width="20" height="20" /></span>
+        <span class="search__body">
+          <span class="search__label">الخدمة</span>
+          <input type="search" name="service" id="q" placeholder="وش الخدمة اللي تحتاجها؟ (كوشة، بوفيه، قهوة...)" />
+        </span>
+      </label>
+      <span class="search__divider" aria-hidden="true"></span>
+      <label class="search__field">
+        <span class="search__icon"><img src="img/icon-location.svg" alt="" width="20" height="20" /></span>
+        <span class="search__body">
+          <span class="search__label">المدينة</span>
+          <span class="search__select">
+            <select name="city" id="city">
+              <option value="">كل المدن</option>
+              <option>الرياض</option>
+              <option>جدة</option>
+              <option>مكة المكرمة</option>
+              <option>المدينة المنورة</option>
+              <option>الدمام</option>
+              <option>الخبر</option>
+            </select>
+            <img src="img/icon-chevron-down.svg" alt="" width="21" height="21" />
+          </span>
+        </span>
+      </label>
+      <span class="search__divider" aria-hidden="true"></span>
+      <label class="search__field">
+        <span class="search__icon"><img src="img/icon-calendar.svg" alt="" width="20" height="20" /></span>
+        <span class="search__body">
+          <span class="search__label">تاريخ المناسبة <small>(اختياري)</small></span>
+          <input type="text" name="date" id="date-input" placeholder="حدد التاريخ" aria-label="تاريخ المناسبة" />
+        </span>
+      </label>
+      <button type="submit" class="btn btn--brand search__btn">
+        <img src="img/icon-search-btn.svg" alt="" width="20" height="20" />
+        ابحث عن الخدمات
+      </button>
+    </form>
+
+    <!-- ================= الفلاتر والنتائج ================= -->
+    <section class="container container--1184" id="results" aria-label="نتائج الخدمات">
+      <div class="toolbar">
+        <p class="toolbar__count" id="count" aria-live="polite"></p>
+        <label class="sort">ترتيب حسب
+          <span class="search__select">
+            <select id="sort">
+              <option value="rating">الأعلى تقييماً</option>
+              <option value="price-asc">السعر: من الأقل</option>
+              <option value="price-desc">السعر: من الأعلى</option>
+            </select>
+            <img src="img/icon-chevron-down.svg" alt="" width="21" height="21" />
+          </span>
+        </label>
+      </div>
+
+      <div class="chips" role="group" aria-label="تصنيفات الخدمات">
+          <button type="button" class="chip chip--all" data-cat="" aria-pressed="true">الكل</button>
+          <button type="button" class="chip" data-cat="hosts" aria-pressed="false"><img src="img/cat-hosts.webp" alt="" />مضيفين وقهوجية</button>
+          <button type="button" class="chip" data-cat="catering" aria-pressed="false"><img src="img/cat-catering.webp" alt="" />كيترينق وبوفيهات</button>
+          <button type="button" class="chip" data-cat="decor" aria-pressed="false"><img src="img/cat-decor.webp" alt="" />ديكورات احتفالات</button>
+          <button type="button" class="chip" data-cat="sweets" aria-pressed="false"><img src="img/cat-sweets.webp" alt="" />حلويات وشوكليت</button>
+          <button type="button" class="chip" data-cat="flowers" aria-pressed="false"><img src="img/cat-flowers.webp" alt="" />زهور وهدايا</button>
+          <button type="button" class="chip" data-cat="dj" aria-pressed="false"><img src="img/cat-dj.webp" alt="" />طرب وDJ</button>
+          <button type="button" class="chip" data-cat="supplies" aria-pressed="false"><img src="img/cat-supplies.webp" alt="" />مستلزمات المناسبات</button>
+          <button type="button" class="chip" data-cat="kitchens" aria-pressed="false"><img src="img/cat-kitchens.webp" alt="" />مطابخ وذبائح</button>
+          <button type="button" class="chip" data-cat="cafes" aria-pressed="false"><img src="img/cat-cafes.webp" alt="" />كافيهات ولاونجات</button>
+      </div>
+
+      <div class="listing" id="listing"></div>
+
+      <div class="empty" id="empty" hidden>
+        <h3>ما لقينا خدمات بهالفلاتر</h3>
+        <p>جرّب تغير التصنيف أو المدينة أو كلمة البحث.</p>
+        <button type="button" class="btn btn--brand" id="reset">عرض كل الخدمات</button>
+      </div>
+      <p class="note">الموردين والأسعار المعروضة أمثلة توضيحية.</p>
+
+      <div class="cta-band reveal">
+        <div class="why__glow why__glow--a" aria-hidden="true"></div>
+        <div>
+          <h2>عندك خدمة للمناسبات؟</h2>
+          <p>انضم لإزهلها بارتي واعرض خدماتك لآلاف العملاء اللي يجهزون لمناسباتهم.</p>
+        </div>
+        <a href="#" class="btn btn--brand btn--lg">انضم كمورد</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= الفوتر ================= -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__grid reveal">
+        <div class="footer__brand">
+          <img src="img/logo.webp" alt="إزهلها بارتي" width="82" height="82" class="footer__logo" loading="lazy" />
+          <p>إزهلها بارتي - المنصة السعودية الرائدة لربط منظمي المناسبات بنخبة موردي خدمات الضيافة والاحتفالات، لنجعل من مناسبتك ذكرى لا تُنسى.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="X (تويتر)">𝕏</a>
+            <a href="#" aria-label="إنستقرام">📷</a>
+            <a href="#" aria-label="تيك توك">🎵</a>
+          </div>
+        </div>
+        <div class="footer__col footer__col--3">
+          <h4>استكشف</h4>
+          <ul>
+            <li><a href="services.html#hosts">مضيفين وقهوجية</a></li>
+            <li><a href="services.html#catering">كيترينق وبوفيهات مفتوحة</a></li>
+            <li><a href="services.html#decor">ديكورات وتنسيق قاعات</a></li>
+            <li><a href="services.html#sweets">حلويات وشوكولاتة ضيافة</a></li>
+            <li><a href="services.html">كل الخدمات</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>للموردين</h4>
+          <ul>
+            <li><a href="#">انضم كمورد شريك</a></li>
+            <li><a href="#">لوحة تحكم المورد</a></li>
+            <li><a href="#">شروط ومعايير الانضمام</a></li>
+            <li><a href="#">قصص نجاح الشركاء</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>مساعدة وقوانين</h4>
+          <ul>
+            <li><a href="index.html#faq">الأسئلة الشائعة</a></li>
+            <li><a href="#">سياسة الخصوصية</a></li>
+            <li><a href="#">الشروط والأحكام</a></li>
+            <li><a href="#">مركز المساعدة وتواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>جميع الحقوق محفوظة لمنصة إزهلها بارتي © 2025</p>
+        <p>صُنِع بحب في المملكة العربية السعودية 🇸🇦</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/services.js" defer></script>
+</body>
+</html>
